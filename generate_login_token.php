@@ -52,7 +52,7 @@ set_user_preference('login_token', $token, $user->id);
 set_user_preference('login_token_expires', $expires, $user->id);
 
 // Generate login URL
-$login_url = $CFG->wwwroot . '/login_embed.php?token=' . $token;
+$login_url = $CFG->wwwroot . '/tokenlogin.php?token=' . $token;
 
 echo "Token generated successfully for user: {$username}\n";
 echo "Token: {$token}\n";
